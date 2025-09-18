@@ -10,3 +10,6 @@
  * [[2025/2025-09-18|Meeting 2025-09-18]] Meeting
  * [[2025/2025-09-12|Meeting 2025-09-12]] Meeting
 
+# Useful Resources
+
+ * [[Resources]]
