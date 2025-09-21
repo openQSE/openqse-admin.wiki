@@ -1,4 +1,7 @@
 # Resources
 
 ## Papers
- * Paper link here
+ * [Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing -- An analysis of use cases from the NERSC workload](https://arxiv.org/abs/2509.09882)
+ * [The Munich Quantum Software Stack: Connecting End Users, Integrating Diverse Quantum Technologies, Accelerating HPC](https://arxiv.org/abs/2509.02674)
+ * [A terminology for scientific workflow systems](https://www.sciencedirect.com/science/article/pii/S0167739X25002699)
+ * [QSteed: Quantum Software of Compilation for Supporting Real Quantum Device](https://arxiv.org/abs/2501.06993)
