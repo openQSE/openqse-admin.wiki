@@ -5,3 +5,4 @@
  * [The Munich Quantum Software Stack: Connecting End Users, Integrating Diverse Quantum Technologies, Accelerating HPC](https://arxiv.org/abs/2509.02674)
  * [A terminology for scientific workflow systems](https://www.sciencedirect.com/science/article/pii/S0167739X25002699)
  * [QSteed: Quantum Software of Compilation for Supporting Real Quantum Device](https://arxiv.org/abs/2501.06993)
+ * [First Practical Experiences Integrating Quantum Computers with HPC Resources: A Case Study With a 20-qubit Superconducting Quantum Computer](https://arxiv.org/abs/2509.12949)
