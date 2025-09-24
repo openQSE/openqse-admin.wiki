@@ -7,3 +7,4 @@
  * [QSteed: Quantum Software of Compilation for Supporting Real Quantum Device](https://arxiv.org/abs/2501.06993)
  * [First Practical Experiences Integrating Quantum Computers with HPC Resources: A Case Study With a 20-qubit Superconducting Quantum Computer](https://arxiv.org/abs/2509.12949)
  * [Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing -- An analysis of use cases from the NERSC workload](https://arxiv.org/abs/2509.09882)
+ * [Productive Quantum Programming Needs Better Abstract Machines](https://arxiv.org/abs/2505.00718)
