@@ -1,3 +1,7 @@
+# Website
+
+[openqse.org](https://www.openqse.org)
+
 # Meetings
 
  * 1st/3rd Mondays of month, @ 12pm-1pm ET ([View Meeting Time in Your Timezone](https://time.is/1200_in_ET))
@@ -12,6 +16,13 @@
 | Munich (Germany)           | 1:00 AM CEST (next day)  | 6:00 PM CEST               |
 | Tokyo (Japan)              | 8:00 AM JST (next day)   | 1:00 AM JST (next day)     |
 
+
+# Repositories
+
+| Repository       | Description |
+|------------------|-------------|
+| [openqse-spec](https://github.com/openQSE/openqse-spec)     | The openQSE specification and architecture (WIP) |
+| [openqse-admin](https://github.com/openQSE/openqse-admin)   | Repository containing administrative items; meeting minutes, wiki |
 
 # Meeting Notes
 
