@@ -6,11 +6,11 @@
 
 | Location       | 1st & 3rd Monday (12 PM ET) | 2nd & 4th Monday (7 PM ET) |
 |----------------|------------------------------|-----------------------------|
-| California (San Francisco) | 9:00 AM PT                 | 4:00 PM PT                |
-| New York (Eastern)         | 12:00 PM ET                | 7:00 PM ET                |
-| London (UK)                | 5:00 PM BST                | 12:00 AM BST (next day)   |
-| Munich (Germany)           | 6:00 PM CEST               | 1:00 AM CEST (next day)   |
-| Tokyo (Japan)              | 1:00 AM JST (next day)     | 8:00 AM JST (next day)    |
+| California (San Francisco) | 4:00 PM PT               | 9:00 AM PT                 |
+| New York (Eastern)         | 7:00 PM ET               | 12:00 PM ET                |
+| London (UK)                | 12:00 AM BST (next day)  | 5:00 PM BST                |
+| Munich (Germany)           | 1:00 AM CEST (next day)  | 6:00 PM CEST               |
+| Tokyo (Japan)              | 8:00 AM JST (next day)   | 1:00 AM JST (next day)     |
 
 
 # Meeting Notes
