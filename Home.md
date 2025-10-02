@@ -1,3 +1,8 @@
+# Mission
+
+Enabling interoperable, sustainable, and community-driven software for the quantum-HPC future
+- [Travis Humble's Presentation](https://github.com/openQSE/openqse-admin/blob/main/docs/openQSECommunityStructure.pdf): Gives a detailed overview of the openQSE initiative
+
 # Website
 
 [openqse.org](https://www.openqse.org)
