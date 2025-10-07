@@ -33,6 +33,7 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
 ## 2025 Meetings
 
+ * [[2025/2025-10-06|Meeting 2025-10-06]] Meeting
  * [[2025/2025-09-29|Meeting 2025-09-29]] Meeting
  * [[2025/2025-09-18|Meeting 2025-09-18]] Meeting
  * [[2025/2025-09-12|Meeting 2025-09-12]] Meeting
