@@ -9,3 +9,4 @@
  * [Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing -- An analysis of use cases from the NERSC workload](https://arxiv.org/abs/2509.09882)
  * [Productive Quantum Programming Needs Better Abstract Machines](https://arxiv.org/abs/2505.00718)
  * [Hybrid Sequential Quantum Computing](https://arxiv.org/abs/2510.05851)
+ * [Hybrid Classical-Quantum Supercomputing: A demonstration of a multi-user, multi-QPU and multi-GPU environment](https://arxiv.org/abs/2508.16297)
