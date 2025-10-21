@@ -6,7 +6,7 @@ Welcome to the OpenQSE project! This guide will help you get started as a contri
 
 To join the OpenQSE project:
 
-1. **Send your GitHub User ID** to the project Secretary
+1. **Send your GitHub User ID** to the project Secretary via [OpenQSE Slack](https://openqse.slack.com/archives/C09FGT3BPN2)
    - Provide your GitHub username (e.g., `@yourusername`)
 
 2. **Access will be granted** to the openQSE repositories
