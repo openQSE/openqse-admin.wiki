@@ -26,7 +26,7 @@ Once you've been added to the repository, follow these steps to contribute:
    ```
 
 2. **Create an Issue**
-   - Navigate to the Issues tab on GitHub
+   - Navigate to the [Issues tab on GitHub](https://github.com/openQSE/openqse-spec/issues)
    - Create a new issue describing the term you want to add or the change you want to make
    - Note the issue number (e.g., `#42`)
 
@@ -37,7 +37,7 @@ Once you've been added to the repository, follow these steps to contribute:
 
 4. **Make your changes**
    - Add new terms, update definitions, or improve documentation
-   - Review the [README](README.md) for project goals and guidelines
+   - Review the [README](https://github.com/openQSE/openqse-spec/blob/main/README.md) for project goals and guidelines
 
 5. **Commit and push your changes**
    ```bash
