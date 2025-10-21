@@ -31,7 +31,7 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
 # Meeting Notes
 
- - [[2025|2025 Meeting Notes]]
+ - [[2025]]
 
 # Useful Resources
 
