@@ -11,3 +11,4 @@
  * [Hybrid Sequential Quantum Computing](https://arxiv.org/abs/2510.05851)
  * [Hybrid Classical-Quantum Supercomputing: A demonstration of a multi-user, multi-QPU and multi-GPU environment](https://arxiv.org/abs/2508.16297)
  *[When Abstraction Breaks Physics: Rethinking Modular Design in Quantum Software](https://arxiv.org/pdf/2510.18557)
+ *[Quantum Processing Unit (QPU) processing time Prediction with Machine Learning](https://arxiv.org/abs/2510.20630)
