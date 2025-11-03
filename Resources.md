@@ -13,3 +13,4 @@
  * [When Abstraction Breaks Physics: Rethinking Modular Design in Quantum Software](https://arxiv.org/pdf/2510.18557)
  * [Quantum Processing Unit (QPU) processing time Prediction with Machine Learning](https://arxiv.org/abs/2510.20630)
  * [Mind the gaps: The fraught road to quantum advantage](https://arxiv.org/abs/2510.19928)
+ * [Quantum Executor: A Unified Interface for Quantum Computing](https://arxiv.org/abs/2507.07597v1)
