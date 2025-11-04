@@ -14,3 +14,8 @@
  * [Quantum Processing Unit (QPU) processing time Prediction with Machine Learning](https://arxiv.org/abs/2510.20630)
  * [Mind the gaps: The fraught road to quantum advantage](https://arxiv.org/abs/2510.19928)
  * [Quantum Executor: A Unified Interface for Quantum Computing](https://arxiv.org/abs/2507.07597v1)
+
+## Upcoming Events
+### Supercomputing 2025 @ St. Louis
+* [1st International Workshop for Software Frameworks and Workload Management on Quantum and HPC Ecosystems](https://sfwqhe.github.io/sfwm-qhpce/)
+* [Annual Workshop on Large Scale Quantum-Classical Computing (LSQCC)](https://large-scale-quantum-classical-computing.github.io/lsqcc/index.html)
