@@ -1,5 +1,6 @@
 # 2025 Meetings
 
+ * [[2025/Meeting-2025-11-10|Meeting 2025-11-10]]
  * [[2025/Meeting-2025-11-03|Meeting 2025-11-03]]
  * [[2025/Meeting-2025-10-27|Meeting 2025-10-27]]
  * [[2025/Meeting-2025-10-20|Meeting 2025-10-20]]
