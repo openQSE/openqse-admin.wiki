@@ -7,13 +7,6 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
 [openqse.org](https://www.openqse.org)
 
-# Repositories
-
-| Repository       | Description |
-|------------------|-------------|
-| [openqse-spec](https://github.com/openQSE/openqse-spec)     | The openQSE specification and architecture (WIP) |
-| [openqse-admin](https://github.com/openQSE/openqse-admin)   | Repository containing administrative items; meeting minutes, wiki |
-
 # Meetings
 
  * 1st/3rd Mondays of month, @ 12pm-1pm ET ([View Meeting Time in Your Timezone](https://time.is/1200_in_ET))
@@ -33,6 +26,15 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
  - [[2026-Meetings|2026 Meetings]]
  - [[2025-Meetings|2025 Meetings]]
+
+
+# Repositories
+
+| Repository       | Description |
+|------------------|-------------|
+| [openqse-spec](https://github.com/openQSE/openqse-spec)     | The openQSE specification and architecture (WIP) |
+| [openqse-admin](https://github.com/openQSE/openqse-admin)   | Repository containing administrative items; meeting minutes, wiki |
+
 
 # Useful Resources
 
