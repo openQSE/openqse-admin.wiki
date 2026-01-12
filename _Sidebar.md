@@ -7,6 +7,6 @@
 - [2025 Meetings](2025-Meetings)
 
 ### Resources
-- [Architecture Presentations](Architecture Seminar Series)
+- [Architecture Seminar Series](Architecture-Seminar-Series)
 - [Onboarding](ONBOARDING)
 - [Resources](Resources)
