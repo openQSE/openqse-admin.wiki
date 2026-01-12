@@ -38,5 +38,6 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
 # Useful Resources
 
+ * [Architecture Presentations](Architecture_Presentations)
  * [[Resources]]
  * [On Boarding](ONBOARDING)
