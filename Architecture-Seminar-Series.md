@@ -1,9 +1,9 @@
 | Date | Organization |
 |---------|-------------------|
-| **December 8th, 2025**| **[Argonne National Lab (Laura Schulz)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2025-12-08) [(Video)](https://youtu.be/et65LpDipYc)** |
-| **December 15th, 2025**| **[Slurm + QRMI (Hiroshi Horii, Munetaka Ohtani)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2025-12-15) [(Video)](https://youtu.be/L_FdDOLTTzk)** |
-| **January 5th, 2026**| **[MQSC/TUM (Lukas Burgholzer)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-05) [(Video)](https://youtu.be/Qbh8h64jtyE)** |
-| January 12th, 2026|   Miwako Tsuji (U. Tsukuba/RIKEN) |
+| **December 8th, 2025**| **[Argonne National Lab (Laura Schulz)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2025-12-08) [(Video)](https://youtu.be/et65LpDipYc)**|
+| **December 15th, 2025**| **[Slurm + QRMI (Hiroshi Horii, Munetaka Ohtani)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2025-12-15) [(Video)](https://youtu.be/L_FdDOLTTzk) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-20251215.pdf)** |
+| **January 5th, 2026**| **[MQSC/TUM (Lukas Burgholzer)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-05) [(Video)](https://youtu.be/Qbh8h64jtyE) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-MQSC-20260105.pdf)** |
+| **January 12th, 2026**|   **[Miwako Tsuji (U. Tsukuba/RIKEN)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-12) [(Video)](https://youtu.be/V_tpmWp-qJs) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-RIKAN-20260113.pdf)** |
 | January 19th, 2026| Pasqal (Aleksander Wennersteen) |
 | January 26th, 2026|  Q-CTRL (Esteban Ginez)  |
 | February 2nd, 2026| ORNL (Amir Shehata) |
