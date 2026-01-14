@@ -12,3 +12,5 @@
 | March 2nd, 2026 |  Xanadu (Lee J. O'Riordan) |
 | March 9, 2026 | IonQ (PoC: Josh Moles)  |
 | March 16, 2026 | **Open** | 
+| March 23, 2026 | **Open** | 
+| March 30, 2026 | Alice & Bob (Kevin Kissell) |
