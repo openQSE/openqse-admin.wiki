@@ -5,12 +5,12 @@
 | **January 5th, 2026**| **[MQSC/TUM (Lukas Burgholzer)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-05) [(Video)](https://youtu.be/Qbh8h64jtyE) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-MQSC-20260105.pdf)** |
 | **January 12th, 2026**|   **[Miwako Tsuji (U. Tsukuba/RIKEN)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-12) [(Video)](https://youtu.be/V_tpmWp-qJs) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-RIKAN-20260113.pdf)** |
 | January 19th, 2026| Pasqal (Aleksander Wennersteen) |
-| January 26th, 2026|  Q-CTRL (Esteban Ginez)  |
+| January 26th, 2026 | Discuss roadmap and plan for workgroups | 
 | February 2nd, 2026| ORNL (Amir Shehata) |
 | February 9th, 2026|    Quantum Brilliance (Christian Ortiz) |
 | February 16th, 2026 |  AWS (Sebastian Stern) |
 | March 2nd, 2026 |  Xanadu (Lee J. O'Riordan) |
 | March 9, 2026 | IonQ (PoC: Josh Moles)  |
 | March 16, 2026 | **Open** | 
-| March 23, 2026 | **Open** | 
+| March 23, 2026 |  Q-CTRL (Esteban Ginez)  |
 | March 30, 2026 | Alice & Bob (Kevin Kissell) |
