@@ -4,7 +4,7 @@
 | **December 15th, 2025**| **[Slurm + QRMI (Hiroshi Horii, Munetaka Ohtani)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2025-12-15) [(Video)](https://youtu.be/L_FdDOLTTzk) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-20251215.pdf)** |
 | **January 5th, 2026**| **[MQSC/TUM (Lukas Burgholzer)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-05) [(Video)](https://youtu.be/Qbh8h64jtyE) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-MQSC-20260105.pdf)** |
 | **January 12th, 2026**|   **[Miwako Tsuji (U. Tsukuba/RIKEN)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-12) [(Video)](https://youtu.be/V_tpmWp-qJs) [(Slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-RIKAN-20260113.pdf)** |
-| January 19th, 2026| **[Pasqal (Aleksander Wennersteen)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-19) [(video)](https://youtu.be/a853rufbSA0) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Pasqal-20260119.pdf)**|
+| January 19th, 2026| **[Pasqal (Aleksander Wennersteen)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-19) [(video)](https://youtu.be/DoRbE9p2LuM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Pasqal-20260119.pdf)**|
 | January 26th, 2026 | Discuss roadmap and plan for workgroups | 
 | February 2nd, 2026| ORNL (Amir Shehata) |
 | February 9th, 2026|    Quantum Brilliance (Christian Ortiz) |
