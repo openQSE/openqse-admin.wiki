@@ -7,7 +7,7 @@
 | **January 19th, 2026**| **[Pasqal (Aleksander Wennersteen)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-19) [(video)](https://youtu.be/DoRbE9p2LuM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Pasqal-20260119.pdf)**|
 | **January 26th, 2026** | **[Discuss roadmap and plan for workgroups](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-01-26)** | 
 | **February 2nd, 2026** | **[Use-Cases working group kick-off (Johannes Blaschke)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-02)** |
-| **February 9th, 2026**|**[Quantum Brilliance (Christian Ortiz)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-09) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openqSE-QB-20260219.pdf) [(video)](https://www.youtube.com/watch?v=csW9jKKqvt4) |
+| **February 9th, 2026**|**[Quantum Brilliance (Christian Ortiz)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-09) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openqSE-QB-20260219.pdf) [(video)](https://www.youtube.com/watch?v=csW9jKKqvt4)** |
 | February 16th, 2026 |  AWS (Sebastian Stern) |
 | March 2nd, 2026 |  Xanadu (Lee J. O'Riordan) |
 | March 9, 2026 | IonQ (PoC: Josh Moles)  |
