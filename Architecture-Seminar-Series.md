@@ -12,5 +12,5 @@
 | March 2nd, 2026 |  Xanadu (Lee J. O'Riordan) |
 | March 9, 2026 | IonQ (PoC: Josh Moles)  |
 | March 16, 2026 | Deep dive into Qiskit Architecture (Matthew Treinish  - IBM) | 
-| March 23, 2026 |  Q-CTRL (Esteban Ginez)  |
+| March 23, 2026 |  University of Illinois (Nunez-Corrales, Santiago)  |
 | March 30, 2026 | Alice & Bob (Kevin Kissell) |
