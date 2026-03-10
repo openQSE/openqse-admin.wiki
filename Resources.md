@@ -17,6 +17,8 @@
  * [Closed-loop calculations of electronic structure on a quantum processor and a classical supercomputer at full scale](https://arxiv.org/abs/2511.00224)
  * [Circuit knitting with classical communication](https://arxiv.org/abs/2205.00016)
  * [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](https://arxiv.org/abs/2503.11450)
+ * [Standardizing Access to Heterogeneous Quantum Backends: A Case Study on Cloud Service Integration with QDMI](https://arxiv.org/abs/2603.05138v1)
+
 
 ## Upcoming Events
 ### Supercomputing - Asia @ Osaka Japan
