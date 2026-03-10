@@ -44,10 +44,11 @@ Canonical reference for attendee normalization from `Meeting-*.md` attendance ta
 | Aleksander Wennersteen | PASQAL | Aleksander Wennersteen |
 | Alex Chernoguzov | Quantinuum | Alex Chernoguzov |
 | Amir Shehata | ORNL | Shehata, Amir; Amir Shehata |
+| Andres Paz | Unknown | Andres Paz |
 | Andrea Delgado | Qblox | Andrea; Andrea Delgado |
 | Antonio Corcoles | IBM | Antonio Corcoles |
 | Tom Beck | ORNL | Beck, Tom |
-| Catalina Albornoz | Xanadu | Catalina Albornoz |
+| Catalina Albornoz | Xanadu | Catalina Albornoz; Catalina (Xanadu) (Unverified) |
 | Christian Heiter | HPE | Heiter, Christian; Christian Heiter |
 | Christian Ortiz | Quantum Brilliance | Christian Ortiz |
 | Claire Marvinney | ORNL | Claire Marvinney |
@@ -59,14 +60,16 @@ Canonical reference for attendee normalization from `Meeting-*.md` attendance ta
 | Guen Prawiroatmodjo | IonQ | Guen Prawiroatmodjo |
 | Hiroshi Horii | IBM | Hiroshi HOrii; Hiroshi Horii |
 | In-Saeng Suh | ORNL | Suh, In-Saeng; In-Saeng Suh |
-| Jeff Heckey | AWS | Jeffrey Heckey; Jeff Heckey; Jeff |
+| Jack Lange | ORNL | Lange, Jack |
+| Jeff Heckey | AWS | Jeffrey Heckey; Jeff Heckey; Jeff; Jeff (Unverified) |
+| Jiri Schindler | Unknown | Jiri Schindler (Unverified) |
 | Johannes Blaschke | EIT | Johannes Blaschke |
 | John Children | Quantinuum | John Children |
 | Jorge Echavarria | LRZ / MQV | Jorge Echavarria |
 | Josh Moles | IonQ | Josh Moles |
 | Justin Lietz | NVIDIA | Justin Lietz |
-| Kevin Kissell | Alice & Bob | Kevin Kissell; Kevin Kissel; Kevin K.; Kevin K |
-| Laura Schulz | ANL | Laura Schulz |
+| Kevin Kissell | Alice & Bob | Kevin Kissell; Kevin Kissel; Kevin K.; Kevin K; Kevin (A&B) (Unverified) |
+| Laura Schulz | ANL | Laura Schulz; Schulz, Laura (External) |
 | Lee O'Riordan | Xanadu | Lee O'Riordan |
 | Lukas Burgholzer | Munich Quantum Software | Lukas Burgholzer |
 | Mar Tejedor | BSC | Mar Tejedor |
@@ -85,7 +88,7 @@ Canonical reference for attendee normalization from `Meeting-*.md` attendance ta
 | Spencer Churchill | IonQ | Spencer Churchill |
 | Stefano Mensa | NVIDIA | Stefano Mensa |
 | Sven Karlsson | DTU | Sven Karlsson |
-| Thomas Naughton | ORNL | Thomas Naughton |
+| Thomas Naughton | ORNL | Thomas Naughton; Naughton III, Thomas |
 | Tyler Takeshita | Amazon | Tyler Takeshita |
 | Xin Zhan | HPE | Zhan, Xin; Xin Zhan |
 | Yasuko Eckert | AMD | Yasuko Eckert |
