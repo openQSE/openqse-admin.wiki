@@ -18,13 +18,12 @@
  * [Circuit knitting with classical communication](https://arxiv.org/abs/2205.00016)
  * [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](https://arxiv.org/abs/2503.11450)
  * [Standardizing Access to Heterogeneous Quantum Backends: A Case Study on Cloud Service Integration with QDMI](https://arxiv.org/abs/2603.05138v1)
-
+ * [Reference Architecture of a Quantum-Centric Supercomputer](https://arxiv.org/abs/2603.10970)
 
 ## Upcoming Events
-### Supercomputing - Asia @ Osaka Japan
+### Supercomputing 2026
 ### International Supercomputing (ISC 2026)
+### IEEE QCE 2026
 
 ## Previous Events
-### Supercomputing 2025 @ St. Louis
-* [1st International Workshop for Software Frameworks and Workload Management on Quantum and HPC Ecosystems](https://sfwqhe.github.io/sfwm-qhpce/)
-* [Annual Workshop on Large Scale Quantum-Classical Computing (LSQCC)](https://large-scale-quantum-classical-computing.github.io/lsqcc/index.html)
+### Supercomputing 2026 @ St. Louis
