@@ -9,8 +9,8 @@
 | **February 2nd, 2026** | **[Use-Cases working group kick-off (Johannes Blaschke)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-02)** |
 | **February 9th, 2026**|**[Quantum Brilliance (Christian Ortiz)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-09)  [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openqSE-QB-20260219.pdf) [(video)](https://www.youtube.com/watch?v=csW9jKKqvt4)** |
 | **February 16th, 2026** |  **[AWS (Sebastian Stern & Jeff Heckey)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-02-16) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openqSE-AWS-20260216.pdf) [(video)](https://www.youtube.com/watch?v=bn9OVgcJC-k)** |
-| March 2nd, 2026 |  Xanadu (Lee J. O'Riordan) |
-| March 9, 2026 | IonQ (PoC: Josh Moles)  |
+| **March 2nd, 2026** |  **[Xanadu (Lee J. O'Riordan)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-02) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Xanadu-20260303.pdf) [(video)](https://youtu.be/MdWc8juXRdg)**|
+| **March 9, 2026** | **[IonQ (PoC: Josh Moles)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-09) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IonQ-20260309.pdf) [(video)](https://youtu.be/InY8peG8cNA)**|
 | March 16, 2026 | Deep dive into Qiskit Architecture (Matthew Treinish  - IBM) | 
 | March 23, 2026 |  University of Illinois (Nunez-Corrales, Santiago)  |
 | March 30, 2026 | Alice & Bob (Kevin Kissell) |
