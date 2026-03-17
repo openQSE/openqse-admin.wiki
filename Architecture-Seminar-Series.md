@@ -14,3 +14,4 @@
 | March 16, 2026 | Deep dive into Qiskit Architecture (Matthew Treinish  - IBM) | 
 | March 23, 2026 |  University of Illinois (Nunez-Corrales, Santiago)  |
 | March 30, 2026 | Alice & Bob (Kevin Kissell) |
+| April 13, 2026 | Quantinuum (Alex Chernoguzov) |
