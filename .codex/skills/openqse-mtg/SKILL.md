@@ -1,11 +1,11 @@
 ---
 name: openqse-mtg
-description: Build openQSE meeting notes from a transcript and attendance export. Use when Codex needs to turn a meeting transcript (.docx or extracted text) plus a Teams attendance CSV into markdown notes, normalize attendees against NAMES_CANONICAL.md in the working year directory, include attendance directly in the meeting page, surface proposed canonical-name changes for review, and optionally update NAMES_CANONICAL.md only after explicit user approval.
+description: Build openQSE meeting notes from a transcript and attendance export. Use when Codex needs to turn a meeting transcript (.docx or extracted text) plus a Teams attendance CSV into markdown notes, normalize attendees against the repo-root canonical names file `.NAMES_CANONICAL.md`, include attendance directly in the meeting page, surface proposed canonical-name changes for review, and optionally update `.NAMES_CANONICAL.md` only after explicit user approval.
 ---
 
 # openQSE Meeting Notes
 
-Produce meeting notes for an openQSE year directory such as `2026/` from a transcript and an attendance export. Normalize attendee names and orgs against `NAMES_CANONICAL.md`, preserve year-directory conventions, and keep the output concise.
+Produce meeting notes for openQSE meeting materials stored under a year directory such as `2026/` from a transcript and an attendance export. Normalize attendee names and orgs against the repo-root canonical names file `.NAMES_CANONICAL.md`, preserve year-directory conventions, and keep the output concise.
 
 ## Example Invocation
 
@@ -23,10 +23,12 @@ Gather these inputs before writing anything:
 
 - Transcript file, usually `Meeting-YYYY-MM-DD-transcript.docx`
 - Attendance export, usually `Meeting-YYYY-MM-DD-attendance.csv`
-- Canonical attendee reference in the working year directory: `NAMES_CANONICAL.md`
+- Canonical attendee reference at the top of the repo: `.NAMES_CANONICAL.md`
 - Existing meeting page or template if one already exists for that date
 
-Run the skill from the year directory that contains the meeting files, for example `<reporoot>/2026/`.
+The skill may be run from `<reporoot>/` or from a year directory such as `<reporoot>/2026/`. Resolve canonical names from `<reporoot>/.NAMES_CANONICAL.md`, not from a year-local copy.
+Determine the target year directory from the strongest available meeting-date evidence in the provided inputs. If the correct `YYYY/` directory cannot be determined confidently, stop before editing and ask the user to confirm it.
+Treat `.NAMES_CANONICAL.md` as mutable repo-level working data. It may be gitignored by the wiki checkout, but the skill may update it after explicit user approval.
 
 If one input is missing, continue with the available artifact and state what could not be derived.
 
@@ -37,7 +39,7 @@ Use only the provided meeting inputs:
 - transcript
 - attendance export
 - existing meeting page for the same date
-- `NAMES_CANONICAL.md`
+- `.NAMES_CANONICAL.md`
 
 Rules:
 
@@ -58,11 +60,13 @@ Resolve the meeting date from the strongest available source in this order:
 
 If these sources disagree, stop before editing and ask the user to confirm the date. Do not guess. If an attendance filename appears to contain a typo but the user confirms the intended date, use the confirmed date and call out the filename mismatch briefly.
 
+Use the resolved meeting date to choose the target year directory `YYYY/`. If the date is known but the matching year directory is missing or multiple plausible locations exist, stop and ask before creating or editing files.
+
 ## Safety Rules
 
-- Prompt before any file edit. Do not edit the meeting page, `NAMES_CANONICAL.md`, or any other file until the user has confirmed the specific edit step.
+- Prompt before any file edit. Do not edit the meeting page, `.NAMES_CANONICAL.md`, or any other file until the user has confirmed the specific edit step.
 - Treat the meeting-page edit as a hard approval gate. After presenting the proposed attendee table and note changes, stop and ask a direct approval question such as `Approve updating Meeting-YYYY-MM-DD.md now?` Do not imply the update already happened.
-- Never modify `NAMES_CANONICAL.md` automatically.
+- Never modify `.NAMES_CANONICAL.md` automatically.
 - Never overwrite an existing `Meeting-YYYY-MM-DD.md` without first reading it and updating it in place.
 - If a meeting page already exists and may contain manual edits, update it in place carefully rather than replacing it wholesale.
 - Use the meeting date from the user request or the provided transcript or attendance filenames. Do not guess based on the newest file in the directory.
@@ -70,32 +74,33 @@ If these sources disagree, stop before editing and ask the user to confirm the d
 
 ## Quick Workflow
 
-1. Inspect the working year directory for the meeting date, existing `Meeting-*.md` files, and `NAMES_CANONICAL.md`.
-2. Save the input transcript into the year directory as `Meeting-YYYY-MM-DD-transcript.docx` if the transcript was provided from elsewhere and that filename does not already exist.
-3. Extract transcript text if needed.
-4. Parse and normalize attendance against `NAMES_CANONICAL.md`.
-5. Show the proposed attendee table and any proposed canonical additions or variants in the chat.
-6. Ask whether to update `Meeting-YYYY-MM-DD.md`.
-7. After `Meeting-YYYY-MM-DD.md` is updated, ask whether to apply canonical updates to `NAMES_CANONICAL.md`, one proposed person or variant at a time.
-8. Verify filenames, transcript link placement, and sections before finishing.
+1. Inspect the provided inputs and repo layout to determine the meeting date and target `YYYY/` directory, then verify that `<reporoot>/.NAMES_CANONICAL.md` exists.
+2. If the target year directory cannot be identified confidently, ask the user before editing anything.
+3. Save the input transcript into the target year directory as `Meeting-YYYY-MM-DD-transcript.docx` if the transcript was provided from elsewhere and that filename does not already exist.
+4. Extract transcript text if needed.
+5. Parse and normalize attendance against `<reporoot>/.NAMES_CANONICAL.md`.
+6. Show the proposed attendee table and any proposed canonical additions or variants in the chat.
+7. Ask whether to update `YYYY/Meeting-YYYY-MM-DD.md`.
+8. After `YYYY/Meeting-YYYY-MM-DD.md` is updated, ask whether to apply canonical updates to `.NAMES_CANONICAL.md`, one proposed person or variant at a time.
+9. Verify filenames, transcript link placement, and sections before finishing.
 
 ## Prompting Sequence
 
 Follow this interaction order:
 
-1. Confirm the meeting date and inputs if there is any mismatch or ambiguity.
+1. Confirm the meeting date, target year directory, and inputs if there is any mismatch or ambiguity.
 2. Summarize what will be updated.
 3. Show the proposed attendee table and proposed canonical changes in the chat.
-4. Ask for approval to update `Meeting-YYYY-MM-DD.md` with a standalone, explicit question. Make it visually obvious that no file edit has happened yet.
-5. Apply the `Meeting-YYYY-MM-DD.md` edit only after approval.
-6. Ask for approval for each proposed `NAMES_CANONICAL.md` change, one item at a time.
+4. Ask for approval to update `YYYY/Meeting-YYYY-MM-DD.md` with a standalone, explicit question. Make it visually obvious that no file edit has happened yet.
+5. Apply the `YYYY/Meeting-YYYY-MM-DD.md` edit only after approval.
+6. Ask for approval for each proposed `.NAMES_CANONICAL.md` change, one item at a time.
 7. Apply only the approved canonical changes.
 
 Do not combine these approvals into a single implicit step.
 
 ## Transcript Handling
 
-If the user provides a transcript from outside the working year directory, save a copy into the year directory using the repo convention `Meeting-YYYY-MM-DD-transcript.docx`, but only when that exact file does not already exist. Never overwrite an existing transcript file silently. If the correctly named transcript file is already present, prompt the user to decide whether to reuse the existing file or replace it with the newly provided transcript.
+If the user provides a transcript from outside the target year directory, save a copy into that year directory using the repo convention `Meeting-YYYY-MM-DD-transcript.docx`, but only when that exact file does not already exist. Never overwrite an existing transcript file silently. If the correctly named transcript file is already present, prompt the user to decide whether to reuse the existing file or replace it with the newly provided transcript.
 
 For `.docx` transcripts, prefer built-in extraction before writing custom code:
 
@@ -116,12 +121,12 @@ Summarize from the transcript with these rules:
 
 ## Attendance Handling
 
-The attendance export in the working year directory is typically a Microsoft Teams tab-delimited file, often encoded as UTF-16. You may use the helper script to parse and normalize the CSV, but treat it as an internal parser only, not as a generator of deliverable files.
+The attendance export in the target year directory is typically a Microsoft Teams tab-delimited file, often encoded as UTF-16. You may use the helper script to parse and normalize the CSV, but treat it as an internal parser only, not as a generator of deliverable files.
 
 ```bash
 python3 ~/.codex/skills/openqse-mtg/scripts/extract_attendance.py \
   --attendance Meeting-2026-03-09-attendance.csv \
-  --folks NAMES_CANONICAL.md \
+  --folks ../.NAMES_CANONICAL.md \
   --date 2026-03-09
 ```
 
@@ -129,18 +134,18 @@ Use the parsed results to build the `## Attendance` table directly inside the me
 
 If `extract_attendance.py` is used, consume its parsing and normalization logic as a helper step only. Do not present any sidecar files as final outputs, and do not rely on those sidecars as part of the user-facing workflow.
 
-If `extract_attendance.py` is unavailable, parse the attendance CSV directly in-memory. Handle UTF-16, tab-delimited Teams exports, normalize names against `NAMES_CANONICAL.md`, and continue without creating any intermediate attendance artifacts.
+If `extract_attendance.py` is unavailable, parse the attendance CSV directly in-memory. Handle UTF-16, tab-delimited Teams exports, normalize names against `.NAMES_CANONICAL.md`, and continue without creating any intermediate attendance artifacts.
 
 If the CSV is missing, build the attendance section manually from available context and state that canonical update suggestions could not be derived from the attendance export.
 
 ## Canonicalization Rules
 
-- Trust `NAMES_CANONICAL.md` over raw CSV values.
+- Trust `.NAMES_CANONICAL.md` over raw CSV values.
 - Keep all present participants from the CSV.
 - Prefer the canonical org from the people table when a person matches.
 - When a participant is not found, derive the cleanest reasonable display name from the raw value and use `Unknown` unless an org hint is explicit.
 - Do not write a separate canonical-update file.
-- Instead, show proposed additions and new seen-name variants in the chat and ask whether to add them to `NAMES_CANONICAL.md`.
+- Instead, show proposed additions and new seen-name variants in the chat and ask whether to add them to `.NAMES_CANONICAL.md`.
 - Apply canonical changes only after the user confirms, and handle those confirmations one proposal at a time.
 - If attendance matching is uncertain, keep the cleaned raw name in the meeting notes and present the possible canonical match as a question instead of silently applying it.
 - Never silently change the canonical org for an existing person. Treat that as an explicit user-approved correction.
@@ -205,7 +210,7 @@ Present proposed canonical changes in small, explicit units:
 - New variant: `Add variant for <Canonical Name> | <Canonical Org> | <Variant>?`
 - Org correction: `Change org for <Canonical Name> from <Old Org> to <New Org>?`
 
-Do these one at a time and wait for approval before editing `NAMES_CANONICAL.md`.
+Do these one at a time and wait for approval before editing `.NAMES_CANONICAL.md`.
 
 ## Output Checklist
 
@@ -217,8 +222,8 @@ Before finishing, confirm that:
 - The main meeting page contains a synopsis, numbered sections, and action items.
 - The end of the meeting notes includes an uncommented `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)` line with the correct year and date.
 - Empty sections were omitted or replaced with a brief explicit note.
-- Any proposed `NAMES_CANONICAL.md` additions or variants were shown in the chat before editing.
-- Any update to `NAMES_CANONICAL.md` was performed only after explicit user approval.
+- Any proposed `.NAMES_CANONICAL.md` additions or variants were shown in the chat before editing.
+- Any update to `.NAMES_CANONICAL.md` was performed only after explicit user approval.
 - Any missing transcript or attendance input is called out explicitly.
 - The final response lists every file updated during the run.
 
