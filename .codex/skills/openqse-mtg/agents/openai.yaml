@@ -1,0 +1,4 @@
+interface:
+  display_name: "openQSE Meeting Notes"
+  short_description: "Parse openQSE meeting transcripts and attendance"
+  default_prompt: "Use $openqse-mtg to turn an openQSE transcript and attendance export into meeting notes."
