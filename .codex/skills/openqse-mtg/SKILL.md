@@ -5,7 +5,7 @@ description: Build openQSE meeting notes from a transcript and attendance export
 
 # openQSE Meeting Notes
 
-Produce meeting notes for openQSE meeting materials stored under a year directory such as `2026/` from a transcript and an attendance export. Normalize attendee names and orgs against the repo-root canonical names file `.NAMES_CANONICAL.md`, preserve year-directory conventions, and keep the output concise.
+Produce meeting notes for openQSE meeting materials stored under a year directory such as `2026/` from a transcript and an attendance export. Normalize attendee names and orgs against the repo-root canonical names file `.NAMES_CANONICAL.md`, preserve year-directory conventions, and make the notes section detailed and transcript-grounded.
 
 ## Example Invocation
 
@@ -112,12 +112,19 @@ If `textutil` is unavailable, use another local extractor. Do not block the work
 
 Summarize from the transcript with these rules:
 
-- Be clear and succinct.
-- Use numbered sections for phases or parts of the meeting.
-- Start with a brief synopsis.
-- End with explicit action items as markdown checkboxes.
+- Use this notes structure inside `## **Notes**`:
+  - `### Brief Summary`
+  - `### Detailed Notes`
+- Keep `Brief Summary` short, high-signal, and focused on the main topics, decisions, and outcomes.
+- Make `Detailed Notes` as detailed as the transcript support allows. Capture the flow of the discussion, key technical points, clarifications, questions, tradeoffs, concerns, and stated next steps.
+- Do not repeat the participant list in `Detailed Notes`; attendance already lives in `## Attendance`.
+- Do not restate the meeting date in `Detailed Notes`; the date already appears at the top of the page.
+- Prefer prose and subsection headings over shallow bullet fragments when detail matters.
+- Use numbered subsections within `Detailed Notes` for major discussion segments or topic shifts when that improves readability.
+- End with explicit action items as markdown checkboxes when actions are stated.
 - Keep claims grounded in the transcript. If a point is ambiguous, phrase it cautiously.
 - If the transcript is truncated, noisy, or incomplete, say so explicitly rather than filling gaps.
+- Use `2026/Meeting-2026-03-16.md` as the style example for section placement, but apply the structure above even if the existing file uses older headings such as `Brief Overview`, `Synopsis`, or `Detailed Meeting Minutes`.
 
 ## Attendance Handling
 
@@ -178,7 +185,9 @@ Include:
 - `## Attendance` with a `Person | Institution` markdown table
 - `## **Notes**`
 - AI-generated notice if the page already uses one
-- Concise numbered meeting sections
+- `### Brief Summary`
+- `### Detailed Notes`
+- Detailed transcript-grounded discussion content under `Detailed Notes`
 - `## Action Items` or equivalent checklist block if actions exist
 - A transcript-download line at the end of the meeting notes in this exact form: `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)`
 
@@ -193,14 +202,23 @@ Prefer this structure unless the existing page already uses a close variant:
 - agenda, if already present
 - `## Attendance`
 - `## **Notes**`
-- brief synopsis
-- numbered discussion sections
+- `### Brief Summary`
+- short summary paragraph
+- `### Detailed Notes`
+- detailed discussion sections or subsections grounded in the transcript
 - `## Action Items`, if any
 - files or transcript link block, uncommented and updated if present, otherwise added
 
 When a transcript link already exists but is commented out, malformed, or points to the wrong date or filename, uncomment and correct it instead of adding a duplicate.
 
 If there are no explicit action items in the transcript, omit the section or write `No explicit action items captured.`
+
+For example, for the March 16, 2026 meeting page at `2026/Meeting-2026-03-16.md`, the refined notes body should favor:
+
+- `### Brief Summary` for a compact synthesis of the Qiskit architecture presentation and resulting discussion
+- `### Detailed Notes` for the technical walkthrough and Q&A details
+- no attendee recap inside `Detailed Notes`
+- no restated meeting date inside `Detailed Notes`
 
 ## Canonical Update Prompt Format
 
@@ -219,7 +237,9 @@ Before finishing, confirm that:
 - The attendee table uses canonical names and orgs.
 - The attendee list is included directly in the main meeting page.
 - The transcript file exists in the year directory as `Meeting-YYYY-MM-DD-transcript.docx`, unless an existing correctly named file was reused.
-- The main meeting page contains a synopsis, numbered sections, and action items.
+- The main meeting page contains `### Brief Summary` and `### Detailed Notes`.
+- `Detailed Notes` is specific and substantial, not a thin outline.
+- `Detailed Notes` does not repeat the attendee list or meeting date.
 - The end of the meeting notes includes an uncommented `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)` line with the correct year and date.
 - Empty sections were omitted or replaced with a brief explicit note.
 - Any proposed `.NAMES_CANONICAL.md` additions or variants were shown in the chat before editing.

@@ -25,5 +25,7 @@ Existing meeting pages in this repo commonly include:
 - `## Attendance`
 - `## **Notes**`
 - A brief AI-generated notice
+- Inside `## **Notes**`, prefer `### Brief Summary` followed by `### Detailed Notes`
+- Keep `Detailed Notes` rich and transcript-grounded without repeating attendees or the meeting date
 
 Prefer preserving those sections instead of rewriting the whole page from scratch.
