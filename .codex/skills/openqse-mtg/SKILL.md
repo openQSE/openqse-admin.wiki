@@ -112,38 +112,41 @@ If `textutil` is unavailable, use another local extractor. Do not block the work
 
 Summarize from the transcript with these rules:
 
-- Prefer clear, readable meeting notes over rigid adherence to a single rhetorical format.
-- Organize the notes in the most natural structure for the meeting content, while keeping the page easy to scan.
-- The model may use compact prose, bullets, numbered subsections, or a hybrid of those when appropriate.
-- A good default is to separate:
-  - meeting opening or framing
-  - main presentation or discussion topics
-  - Q&A or follow-up discussion
-  - key takeaways
-  - action items, if any
-  - closing, if useful
-- These headings are preferred patterns, not mandatory section names. Adapt them when a simpler or clearer structure is better.
-- Group related content by topic rather than mechanically following transcript order when that improves clarity.
-- Synthesize and normalize the discussion into useful meeting notes rather than retelling the transcript line by line.
+- Default to the repo's numbered-outline meeting-notes format when generating the notes body.
+- Use a numbered outline structure inside `## **Notes**` unless the user explicitly asks for another format.
+- Do not use prose-heavy summary blocks by default.
+- Organize content by topic, not by raw transcript chronology.
+- Preserve factual rigor while still synthesizing the discussion into readable notes.
 - Keep claims grounded in the transcript. If a point is ambiguous, phrase it cautiously.
 - Synthesis is allowed, invention is not.
 - Do not repeat the participant list in the notes body; attendance already lives in `## Attendance`.
 - Do not restate the meeting date in the notes body; the date already appears at the top of the page.
 - If the transcript is truncated, noisy, or incomplete, say so explicitly rather than filling gaps.
-- Use `2026/Meeting-2026-03-16.md` as a rough placement example, but prefer whatever note structure best matches the meeting.
+- Treat the structured numbered outline below as the primary style reference for section ordering, subsection granularity, bullet density, and action-item presentation.
 
 ## Preferred Note Style
 
 When generating meeting notes, emulate this style:
 
-- Concise, well-structured, high-signal notes
-- Topic-first organization rather than a raw transcript retelling
-- Use hierarchy where it helps, but do not force an outline if concise prose is clearer
-- Make the distinction between presentation content and follow-up discussion clear when the transcript supports it
-- Include synthesis and takeaways when they add value
-- Prefer the kind of formatting a strong general-purpose meeting-notes model would naturally choose
-
-Do not let the outline style reduce factual rigor. If a takeaway or action item is not supported by the transcript, omit it or mark it as tentative.
+- Match the structure and tone of the preferred openQSE numbered-outline notes format described in this skill.
+- Use concise, high-signal outline notes instead of prose-heavy summaries.
+- Use bullets as the default unit of explanation within sections and subsections.
+- Do not use `### Brief Summary` or `### Detailed Notes` unless the user explicitly asks for prose.
+- The `## **Notes**` body must use this top-level section order by default:
+  - `1. Opening`
+  - `2. Presentation Overview (<speaker>)`
+  - `3. Discussion & Q&A`
+  - `4. Key Takeaways`
+  - `5. Action Items`
+  - `6. Closing`
+- Under sections `2` and `3`, use numbered subsections such as `2.1`, `2.2`, `3.1`, `3.2` whenever the transcript supports that granularity.
+- Under numbered subsections, use short bullets for claims, architectural points, tradeoffs, questions, and responses.
+- Capture questions and responses distinctly in the Q&A section when possible.
+- `4. Key Takeaways` should be a concise bullet list of the main conclusions.
+- `6. Closing` should capture wrap-up, thanks, end-of-meeting cues, and any commitments to share slides or materials.
+- Include an action-items table when actions are present.
+- If there are no explicit action items, still include section `5. Action Items` and state `No explicit action items captured.`
+- Do not let the outline style reduce factual rigor. If a takeaway or action item is not supported by the transcript, omit it or mark it as tentative.
 
 ## Attendance Handling
 
@@ -212,31 +215,31 @@ When updating an existing file, preserve unrelated content such as agenda, links
 
 ## Meeting Notes Template
 
-Prefer this structure unless the existing page already uses a close variant:
+Prefer this structure unless the user explicitly asks for something else:
 
 - meeting heading and date block
 - upcoming meetings, if already present
 - agenda, if already present
 - `## Attendance`
 - `## **Notes**`
-- a clear meeting-notes body that may use prose, bullets, subsections, or a hybrid
-- prefer natural topic grouping over line-by-line transcript recitation
-- include synthesis and discussion structure when they improve readability
-- `### Action Items` or equivalent, using the action-item format below, if actions exist
+- a numbered-outline notes body using numbered sections and subsection bullets
+- `1. Opening`
+- `2. Presentation Overview (<speaker>)`
+- `3. Discussion & Q&A`
+- `4. Key Takeaways`
+- `5. Action Items`
+- `6. Closing`
 - files or transcript link block, uncommented and updated if present, otherwise added
+
+Do not replace the numbered-outline body with prose headings such as `Brief Summary` or `Detailed Notes` unless the user explicitly requests prose output.
 
 When a transcript link already exists but is commented out, malformed, or points to the wrong date or filename, uncomment and correct it instead of adding a duplicate.
 
-If there are no explicit action items in the transcript, write `No explicit action items captured.`
+If there are no explicit action items in the transcript, keep section `5. Action Items` and write `No explicit action items captured.`
 
-For example, for the March 16, 2026 meeting page at `2026/Meeting-2026-03-16.md`, the refined notes body should favor:
+For content modeling, use the section structure and formatting rules in this skill as the primary worked example.
 
-- a compact opening or framing section
-- a clear summary of the main architecture walkthrough
-- readable separation of the follow-up discussion where useful
-- a compact synthesis of the main points
-- no attendee recap inside the notes body
-- no restated meeting date inside the notes body
+Do not depend on external example files being present in the repo. If a separate example such as `BETTER.md` was mentioned in the user request, absorb its style into these instructions rather than referencing that file as a required runtime dependency.
 
 ## Canonical Update Prompt Format
 
@@ -255,6 +258,7 @@ Do these one at a time and wait for approval before editing `.NAMES_CANONICAL.md
 - Only include an owner when the transcript supports it.
 - If the owner is unclear, use `Unknown` rather than guessing.
 - If a follow-up is implied but not explicitly committed, note that uncertainty in the `Notes` column.
+- Do not use checkbox lists for action items unless the user explicitly asks for that format.
 
 ## Output Checklist
 
