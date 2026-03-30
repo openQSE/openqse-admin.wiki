@@ -112,39 +112,36 @@ If `textutil` is unavailable, use another local extractor. Do not block the work
 
 Summarize from the transcript with these rules:
 
-- Prefer a structured analytical outline over prose-heavy minutes.
-- Default to this notes structure inside `## **Notes**`:
-  - `### Opening`
-  - `### Presentation Overview`
-  - `### Discussion & Q&A`
-  - `### Key Takeaways`
-  - `### Action Items`
-  - `### Closing`
-- Within those sections, prefer numbered subsections and concise bullets.
-- Use a normalized thematic structure, not a purely chronological retelling, unless chronology is essential.
-- `Opening` should briefly capture who opened the meeting and introduced the session topic or speaker.
-- `Presentation Overview` should group the talk into major conceptual blocks, slide-level themes, or architectural topics.
-- `Discussion & Q&A` should group questions by topic when that improves readability, rather than rigidly following speaker order.
-- `Key Takeaways` should synthesize the most important technical or organizational conclusions from the meeting.
-- `Closing` should briefly capture how the session ended, including any explicit commitments to share materials.
-- Do not repeat the participant list in the notes body; attendance already lives in `## Attendance`.
-- Do not restate the meeting date in the notes body; the date already appears at the top of the page.
+- Prefer clear, readable meeting notes over rigid adherence to a single rhetorical format.
+- Organize the notes in the most natural structure for the meeting content, while keeping the page easy to scan.
+- The model may use compact prose, bullets, numbered subsections, or a hybrid of those when appropriate.
+- A good default is to separate:
+  - meeting opening or framing
+  - main presentation or discussion topics
+  - Q&A or follow-up discussion
+  - key takeaways
+  - action items, if any
+  - closing, if useful
+- These headings are preferred patterns, not mandatory section names. Adapt them when a simpler or clearer structure is better.
+- Group related content by topic rather than mechanically following transcript order when that improves clarity.
+- Synthesize and normalize the discussion into useful meeting notes rather than retelling the transcript line by line.
 - Keep claims grounded in the transcript. If a point is ambiguous, phrase it cautiously.
 - Synthesis is allowed, invention is not.
+- Do not repeat the participant list in the notes body; attendance already lives in `## Attendance`.
+- Do not restate the meeting date in the notes body; the date already appears at the top of the page.
 - If the transcript is truncated, noisy, or incomplete, say so explicitly rather than filling gaps.
-- Use `2026/Meeting-2026-03-16.md` as the style example for section placement, but apply the structure above even if the existing file uses older headings such as `Brief Overview`, `Synopsis`, or `Detailed Meeting Minutes`.
+- Use `2026/Meeting-2026-03-16.md` as a rough placement example, but prefer whatever note structure best matches the meeting.
 
 ## Preferred Note Style
 
 When generating meeting notes, emulate this style:
 
-- Concise, high-density, hierarchical outline
-- Topic-first organization rather than long narrative paragraphs
-- Numbered sections for major themes
-- Short supporting bullets under each section
-- Explicit distinction between presentation content and Q&A or discussion
-- A synthesis section for takeaways
-- A short closing section
+- Concise, well-structured, high-signal notes
+- Topic-first organization rather than a raw transcript retelling
+- Use hierarchy where it helps, but do not force an outline if concise prose is clearer
+- Make the distinction between presentation content and follow-up discussion clear when the transcript supports it
+- Include synthesis and takeaways when they add value
+- Prefer the kind of formatting a strong general-purpose meeting-notes model would naturally choose
 
 Do not let the outline style reduce factual rigor. If a takeaway or action item is not supported by the transcript, omit it or mark it as tentative.
 
@@ -207,12 +204,8 @@ Include:
 - `## Attendance` with a `Person | Institution` markdown table
 - `## **Notes**`
 - AI-generated notice if the page already uses one
-- `### Opening`
-- `### Presentation Overview`
-- `### Discussion & Q&A`
-- `### Key Takeaways`
-- `### Action Items`
-- `### Closing`
+- transcript-grounded notes using the clearest structure for the meeting
+- action items section if actions exist, or a short explicit note if none were captured
 - A transcript-download line at the end of the meeting notes in this exact form: `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)`
 
 When updating an existing file, preserve unrelated content such as agenda, links, and upcoming meeting details.
@@ -226,18 +219,10 @@ Prefer this structure unless the existing page already uses a close variant:
 - agenda, if already present
 - `## Attendance`
 - `## **Notes**`
-- `### Opening`
-- short bullets noting who opened and introduced the speaker or topic
-- `### Presentation Overview`
-- numbered subsections for the major content blocks of the talk
-- `### Discussion & Q&A`
-- numbered subsections grouping discussion topics and responses
-- `### Key Takeaways`
-- short bullets synthesizing the main conclusions
-- `### Action Items`
-- action-item table with columns `Action | Owner | Notes`, if actions exist
-- `### Closing`
-- brief bullets on how the meeting concluded
+- a clear meeting-notes body that may use prose, bullets, subsections, or a hybrid
+- prefer natural topic grouping over line-by-line transcript recitation
+- include synthesis and discussion structure when they improve readability
+- `### Action Items` or equivalent, using the action-item format below, if actions exist
 - files or transcript link block, uncommented and updated if present, otherwise added
 
 When a transcript link already exists but is commented out, malformed, or points to the wrong date or filename, uncomment and correct it instead of adding a duplicate.
@@ -246,10 +231,10 @@ If there are no explicit action items in the transcript, write `No explicit acti
 
 For example, for the March 16, 2026 meeting page at `2026/Meeting-2026-03-16.md`, the refined notes body should favor:
 
-- `### Opening` for the session introduction
-- `### Presentation Overview` for the main architecture walkthrough
-- `### Discussion & Q&A` for the follow-up discussion
-- `### Key Takeaways` for the compact synthesis
+- a compact opening or framing section
+- a clear summary of the main architecture walkthrough
+- readable separation of the follow-up discussion where useful
+- a compact synthesis of the main points
 - no attendee recap inside the notes body
 - no restated meeting date inside the notes body
 
@@ -278,13 +263,12 @@ Before finishing, confirm that:
 - The attendee table uses canonical names and orgs.
 - The attendee list is included directly in the main meeting page.
 - The transcript file exists in the year directory as `Meeting-YYYY-MM-DD-transcript.docx`, unless an existing correctly named file was reused.
-- The notes body uses the preferred structured outline style rather than long-form prose.
-- The main meeting page contains `### Opening`, `### Presentation Overview`, `### Discussion & Q&A`, `### Key Takeaways`, `### Action Items`, and `### Closing`.
-- `Presentation Overview` and `Discussion & Q&A` are specific and substantial, not a thin outline.
+- The notes body is clear, well-structured, and transcript-grounded.
+- The notes are organized for readability rather than as a raw transcript dump.
+- Major presentation content and follow-up discussion are distinguishable where the meeting structure supports that distinction.
 - The notes body does not repeat the attendee list or meeting date.
 - `Key Takeaways` reflects synthesis from the transcript, not unsupported invention.
 - `Action Items` uses the `Action | Owner | Notes` table format when actions exist.
-- `Closing` briefly captures the end of the meeting.
 - The end of the meeting notes includes an uncommented `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)` line with the correct year and date.
 - Empty sections were omitted or replaced with a brief explicit note.
 - Any proposed `.NAMES_CANONICAL.md` additions or variants were shown in the chat before editing.
