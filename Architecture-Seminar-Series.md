@@ -12,6 +12,6 @@
 | **March 2nd, 2026** |  **[Xanadu (Lee J. O'Riordan)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-02) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Xanadu-20260303.pdf) [(video)](https://youtu.be/MdWc8juXRdg)**|
 | **March 9, 2026** | **[IonQ (PoC: Josh Moles)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-09) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IonQ-20260309.pdf) [(video)](https://youtu.be/InY8peG8cNA)**|
 | **March 16, 2026** | **[Deep dive into Qiskit Architecture (Matthew Treinish - IBM)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-16) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-Qiskit-20260316.pdf) [(video)](https://youtu.be/BgeLWXvyBsM)**| 
-| March 23, 2026 |  University of Illinois (Nunez-Corrales, Santiago)  |
-| March 30, 2026 | Alice & Bob (Kevin Kissell) |
+| **March 23, 2026** |  **[University of Illinois (Nunez-Corrales, Santiago)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-23) [(video)](https://youtu.be/HblIfD8ivl4) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-NCSA-UoI-20260323.pdf)** |
+| **March 30, 2026** | **[Alice & Bob (Kevin Kissell)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-30) [(video)](https://youtu.be/m3Esx1OyAc4) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-AandB-20260330.pdf)** |
 | April 13, 2026 | Quantinuum (Alex Chernoguzov) |
