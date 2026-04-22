@@ -19,3 +19,4 @@
 | **April 20, 2026** | **[openQSE software architecture journal paper discussion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-20)** |
 | April 27, 2026 | Application patterns (Yogesh Simmhan - IISc) |
 | May 4, 2026 | Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing<br>An analysis of use cases from the NERSC workload (Daan Camps - NERSC/LBL) |
+| May 11, 2026 | IBM's Quantum Centric Supercomputing (Seetharami R. Seelam) |
