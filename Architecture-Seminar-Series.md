@@ -14,4 +14,8 @@
 | **March 16, 2026** | **[Deep dive into Qiskit Architecture (Matthew Treinish - IBM)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-16) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-Qiskit-20260316.pdf) [(video)](https://youtu.be/BgeLWXvyBsM)**| 
 | **March 23, 2026** |  **[University of Illinois (Nunez-Corrales, Santiago)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-23) [(video)](https://youtu.be/HblIfD8ivl4) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-NCSA-UoI-20260323.pdf)** |
 | **March 30, 2026** | **[Alice & Bob (Kevin Kissell)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-03-30) [(video)](https://youtu.be/m3Esx1OyAc4) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-AandB-20260330.pdf)** |
-| April 13, 2026 | Quantinuum (Alex Chernoguzov) |
+| **April 06, 2026** | **[Proposed openQSE architecture presentation](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-06) [(video)](https://youtu.be/WkGtqk5QMhM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Proposed-openQSE-Architecture-20260406.pdf)** |
+| **April 13, 2026** | **[Quantinuum (Alex Chernoguzov)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-13) [(video)](https://youtu.be/AgUB_-ViuIw) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Quantinuum-20260413.pdf)** |
+| **April 20, 2026** | **[openQSE software architecture journal paper discussion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-20)** |
+| April 27, 2026 | Application patterns (Yogesh Simmhan - IISc) |
+| May 4, 2026 | Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing<br>An analysis of use cases from the NERSC workload (Daan Camps - NERSC/LBL) |
