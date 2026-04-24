@@ -20,3 +20,5 @@
 | April 27, 2026 | Application patterns (Yogesh Simmhan - IISc) |
 | May 4, 2026 | Quantum Computing Technology Roadmaps and<br>Capability Assessment for Scientific Computing:<br>An analysis of use cases from the NERSC workload<br>(Daan Camps - NERSC/LBL) |
 | May 11, 2026 | IBM's Quantum Centric Supercomputing (Seetharami R. Seelam) |
+| May 18, 2026 | Dell (Smriti Bajaj) |
+| May 25, 2026 | HPE (Masoud Mohseni) |
