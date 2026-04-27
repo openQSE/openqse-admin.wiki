@@ -19,6 +19,12 @@
  * [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](https://arxiv.org/abs/2503.11450)
  * [Standardizing Access to Heterogeneous Quantum Backends: A Case Study on Cloud Service Integration with QDMI](https://arxiv.org/abs/2603.05138v1)
  * [Reference Architecture of a Quantum-Centric Supercomputer](https://arxiv.org/abs/2603.10970)
+ * [Toward a Utility-Scale Quantum Supercomputer with Tight HPC-QC-AI Integration](https://community.hpe.com/t5/advancing-life-work/toward-a-utility-scale-quantum-supercomputer-with-tight-hpc-qc/ba-p/7262995)
+ * [How to Build a Quantum Supercomputer: Scaling from Hundreds to Millions of Qubits](https://arxiv.org/abs/2411.10406)
+ * [Partially Fault-Tolerant Quantum Computation for Megaquop Applications](https://arxiv.org/abs/2603.13093)
+ * [Impacts of Decoder Latency on Utility-Scale Quantum Computer Architectures](https://arxiv.org/abs/2511.10633)
+ * [Distributed Quantum Computing via Adaptive Circuit Knitting](https://arxiv.org/abs/2603.12411)
+ * [Quantum-HPC Software Stacks and the openQSE Reference Architecture: A Survey](https://arxiv.org/abs/2604.20912)
 
 ## Upcoming Events
 ### Supercomputing 2026
