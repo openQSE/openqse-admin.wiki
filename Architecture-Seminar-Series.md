@@ -23,3 +23,4 @@
 | May 18, 2026 | Dell (Smriti Bajaj) |
 | May 25, 2026 | HPE (Masoud Mohseni) |
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
+| June 15, 2026 | LBL (Anastasiia Butko) |
