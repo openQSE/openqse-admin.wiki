@@ -1,6 +1,7 @@
 # 2026 Meetings
 
  <!-- Sort: newest (top) to oldest (bottom) -->
+ * [[2026/Meeting-2026-05-04|Meeting 2026-05-04]]
  * [[2026/Meeting-2026-04-27|Meeting 2026-04-27]]
  * [[2026/Meeting-2026-04-20|Meeting 2026-04-20]]
  * [[2026/Meeting-2026-04-13|Meeting 2026-04-13]]
