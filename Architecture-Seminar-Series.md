@@ -17,9 +17,9 @@
 | **April 06, 2026** | **[Proposed openQSE architecture presentation](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-06) [(video)](https://youtu.be/WkGtqk5QMhM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Proposed-openQSE-Architecture-20260406.pdf)** |
 | **April 13, 2026** | **[Quantinuum (Alex Chernoguzov)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-13) [(video)](https://youtu.be/AgUB_-ViuIw) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Quantinuum-20260413.pdf)** |
 | **April 20, 2026** | **[openQSE software architecture journal paper discussion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-20)** |
-| April 27, 2026 | Application patterns (Yogesh Simmhan - IISc) |
-| May 4, 2026 | Quantum Computing Technology Roadmaps and<br>Capability Assessment for Scientific Computing:<br>An analysis of use cases from the NERSC workload<br>(Daan Camps - NERSC/LBL) |
-| May 11, 2026 | IBM's Quantum Centric Supercomputing (Seetharami R. Seelam) |
+| **April 27, 2026** | **[Application patterns (Yogesh Simmhan - IISc)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-27)  [(video)](https://youtu.be/Z5pM4HK18MY) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Workflow-Patterns-20260427.pdf)** |
+| **May 4, 2026** | **[Quantum Computing Technology Roadmaps and<br>Capability Assessment for Scientific Computing:<br>An analysis of use cases from the NERSC workload<br>(Daan Camps - NERSC/LBL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-04) [(video)](https://youtu.be/4tNH6115gUY) [(slides)]()** |
+| **May 11, 2026** | **[IBM's Quantum Centric Supercomputing (Seetharami R. Seelam)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-11) [(video)](https://youtu.be/4hZTqmMKFAU) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QCSC-20260511.pdf)** |
 | May 18, 2026 | Dell (Smriti Bajaj) |
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
