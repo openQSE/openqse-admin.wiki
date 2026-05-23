@@ -22,5 +22,10 @@
 | **May 11, 2026** | **[IBM's Quantum Centric Supercomputing (Seetharami R. Seelam)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-11) [(video)](https://youtu.be/4hZTqmMKFAU) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QCSC-20260511.pdf)** |
 | May 18, 2026 | Dell (Smriti Bajaj) |
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
+| June 01, 2026 | Joint Development Foundation Plans (Gregory Watson - ORNL) |
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
 | June 15, 2026 | LBL (Anastasiia Butko) |
+| June 22, 2026 | ORNL (Luke Bartel) |
+| June 29, 2026 | ORNL - Development update (Amir Shehata) |
+| July 6, 2026 | HPE - Masoud Mohseni |
+| July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
