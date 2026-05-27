@@ -7,6 +7,6 @@
 - [2025 Meetings](2025-Meetings)
 
 ### Resources
-- [Architecture Seminar Series](Architecture-Seminar-Series)
+- [Architecture Seminar Series](https://github.com/openQSE/openqse-admin/wiki/Seminar-Series)
 - [Onboarding](ONBOARDING)
 - [Resources](Resources)
