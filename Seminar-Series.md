@@ -20,7 +20,7 @@
 | **April 27, 2026** | **[Application patterns (Yogesh Simmhan - IISc)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-04-27)  [(video)](https://youtu.be/Z5pM4HK18MY) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Workflow-Patterns-20260427.pdf)** |
 | **May 4, 2026** | **[Quantum Computing Technology Roadmaps and<br>Capability Assessment for Scientific Computing:<br>An analysis of use cases from the NERSC workload<br>(Daan Camps - NERSC/LBL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-04) [(video)](https://youtu.be/4tNH6115gUY) [(slides)]()** |
 | **May 11, 2026** | **[IBM's Quantum Centric Supercomputing (Seetharami R. Seelam)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-11) [(video)](https://youtu.be/4hZTqmMKFAU) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QCSC-20260511.pdf)** |
-| May 18, 2026 | Dell (Smriti Bajaj) |
+| **May 18, 2026** | **[Dell (Smriti Bajaj)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-18) [(video)](https://youtu.be/xSS2nArvvsA) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Dell-20260518.pdf)** |
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
 | June 01, 2026 | Joint Development Foundation Plans (Gregory Watson - ORNL) |
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
