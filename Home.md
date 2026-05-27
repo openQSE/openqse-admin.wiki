@@ -38,6 +38,6 @@ Enabling interoperable, sustainable, and community-driven software for the quant
 
 # Useful Resources
 
- * [Architecture Seminar Series](Architecture-Seminar-Series)
+ * [Architecture Seminar Series](https://github.com/openQSE/openqse-admin/wiki/Seminar-Series)
  * [[Resources]]
  * [On Boarding](ONBOARDING)
