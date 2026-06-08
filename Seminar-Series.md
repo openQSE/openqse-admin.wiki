@@ -24,8 +24,13 @@
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
 | June 01, 2026 | Joint Development Foundation Plans (Gregory Watson - ORNL) |
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
-| June 15, 2026 | LBL (Anastasiia Butko) |
-| June 22, 2026 | ORNL (Luke Bartel) |
-| June 29, 2026 | ORNL - Development update (Amir Shehata) |
+| June 15, 2026 | ORNL - Development update (Amir Shehata) |
+| June 22, 2026 | No meeting - ISC |
+| June 29, 2026 | ORNL (Luke Bartel)  |
 | July 6, 2026 | HPE - Masoud Mohseni |
+| July 13, 2026 | LBL (Anastasiia Butko) |
 | July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
+| July 27, 2026 | Update on Quantum Resource Interface Working group |
+| August 3, 2026 | E4 Engineering |
+| August 10, 2026 | University of Turin |
+| August 17, 2026 | Julich |
