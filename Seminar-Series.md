@@ -31,6 +31,6 @@
 | July 13, 2026 | LBL (Anastasiia Butko) |
 | July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
 | July 27, 2026 | Update on Quantum Resource Interface Working group |
-| August 3, 2026 | E4 Engineering |
-| August 10, 2026 | University of Turin |
+| August 3, 2026 | University of Turin |
+| August 10, 2026 | <TBD> |
 | August 17, 2026 | Julich |
