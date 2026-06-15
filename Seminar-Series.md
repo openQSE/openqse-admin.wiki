@@ -26,7 +26,7 @@
 | June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
 | June 15, 2026 | ORNL - Development update (Amir Shehata) |
 | June 22, 2026 | No meeting - ISC |
-| June 29, 2026 | ORNL (Luke Bartel)  |
+| June 29, 2026 | ORNL - Large-scale quantum chemistry applications with sample-based quantum diagonalization - (Luke Bartel)  |
 | July 6, 2026 | HPE - Masoud Mohseni |
 | July 13, 2026 | LBL (Anastasiia Butko) |
 | July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
