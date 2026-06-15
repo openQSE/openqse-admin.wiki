@@ -1,6 +1,7 @@
 # 2026 Meetings
 
  <!-- Sort: newest (top) to oldest (bottom) -->
+ * [[2026/Meeting-2026-06-15|Meeting 2026-06-15]]
  * [[2026/Meeting-2026-06-08|Meeting 2026-06-08]]
  * [[2026/Meeting-2026-06-01|Meeting 2026-06-01]]
  * No Meeting - 2026-05-25 (US Holiday)
