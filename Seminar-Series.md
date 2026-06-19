@@ -24,7 +24,7 @@
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
 | **June 01, 2026** | **[Joint Development Foundation Plans (Gregory Watson - ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-01) [(video)](https://youtu.be/jTu22KNTLKM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/OpenQSE-ORNL-JDF-Intro-20260601.pdf)** |
 | **June 08, 2026** | **[IBM - QeMCMC (Kate Marshall)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-08) [(video)](https://youtu.be/clrc7kms4XY) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QeMCMC-20260608.pdf)** |
-| **June 15, 2026** | **[ORNL - Development update (Amir Shehata)]() [(video)]() [(slides)]()** |
+| **June 15, 2026** | **[ORNL - Development update (Amir Shehata)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-15) [(video)]() [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-Repositories-20260615.pdf)** |
 | June 22, 2026 | No meeting - ISC |
 | June 29, 2026 | ORNL - Large-scale quantum chemistry applications with sample-based quantum diagonalization - (Luke Bartel)  |
 | July 6, 2026 | HPE - Masoud Mohseni |
