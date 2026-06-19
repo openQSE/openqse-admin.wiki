@@ -22,9 +22,9 @@
 | **May 11, 2026** | **[IBM's Quantum Centric Supercomputing (Seetharami R. Seelam)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-11) [(video)](https://youtu.be/4hZTqmMKFAU) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QCSC-20260511.pdf)** |
 | **May 18, 2026** | **[Dell (Smriti Bajaj)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-05-18) [(video)](https://youtu.be/xSS2nArvvsA) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Dell-20260518.pdf)** |
 | May 25, 2026 | No Meeting - Memorial Day (USA) |
-| June 01, 2026 | Joint Development Foundation Plans (Gregory Watson - ORNL) |
-| June 08, 2026 | IBM - QeMCMC (Kate Marshall) |
-| June 15, 2026 | ORNL - Development update (Amir Shehata) |
+| **June 01, 2026** | **[Joint Development Foundation Plans (Gregory Watson - ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-01) [(video)](https://youtu.be/jTu22KNTLKM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/OpenQSE-ORNL-JDF-Intro-20260601.pdf)** |
+| **June 08, 2026** | **[IBM - QeMCMC (Kate Marshall)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-08) [(video)](https://youtu.be/clrc7kms4XY) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-IBM-QeMCMC-20260608.pdf)** |
+| **June 15, 2026** | **[ORNL - Development update (Amir Shehata)]() [(video)]() [(slides)]()** |
 | June 22, 2026 | No meeting - ISC |
 | June 29, 2026 | ORNL - Large-scale quantum chemistry applications with sample-based quantum diagonalization - (Luke Bartel)  |
 | July 6, 2026 | HPE - Masoud Mohseni |
@@ -33,4 +33,4 @@
 | July 27, 2026 | Update on Quantum Resource Interface Working group |
 | August 3, 2026 | University of Turin |
 | August 10, 2026 | <TBD> |
-| August 17, 2026 | Julich |
+| August 17, 2026 | Infleqtion |
