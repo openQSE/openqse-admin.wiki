@@ -1,6 +1,7 @@
 # 2026 Meetings
 
  <!-- Sort: newest (top) to oldest (bottom) -->
+ * [[2026/Meeting-2026-07-06|Meeting 2026-07-06]]
  * [[2026/Meeting-2026-06-29|Meeting 2026-06-29]]
  * No Meeting - 2026-06-22 (many attending ISC)
  * [[2026/Meeting-2026-06-15|Meeting 2026-06-15]]
