@@ -1,6 +1,8 @@
 ---
 name: openqse-mtg
 description: Build openQSE meeting notes from a transcript and attendance export. Use when Codex needs to turn a meeting transcript (.docx or extracted text) plus a Teams attendance CSV into markdown notes, normalize attendees against the repo-root canonical names file `.NAMES_CANONICAL.md`, include attendance directly in the meeting page, surface proposed canonical-name changes for review, and optionally update `.NAMES_CANONICAL.md` only after explicit user approval.
+version: "v2"
+last_updated: "2026-07-17"
 ---
 
 # openQSE Meeting Notes
@@ -132,6 +134,8 @@ When generating meeting notes, emulate this style:
 - Use concise, high-signal outline notes instead of prose-heavy summaries.
 - Use bullets as the default unit of explanation within sections and subsections.
 - Do not use `### Brief Summary` or `### Detailed Notes` unless the user explicitly asks for prose.
+- Immediately after the `## **Notes**` heading, include this notice exactly: `* **NOTICE:** Notes generated using AI; please verify accuracy.`
+- If an AI-generated-content notice already exists, normalize it to the exact notice above instead of adding a duplicate.
 - The `## **Notes**` body must use this top-level section order by default:
   - `1. Opening`
   - `2. Presentation Overview (<speaker>)`
@@ -206,7 +210,7 @@ Include:
 - Meeting heading and date block if the page already uses them
 - `## Attendance` with a `Person | Institution` markdown table
 - `## **Notes**`
-- AI-generated notice if the page already uses one
+- AI-generated notice directly under `## **Notes**` in this exact form: `* **NOTICE:** Notes generated using AI; please verify accuracy.`
 - transcript-grounded notes using the clearest structure for the meeting
 - action items section if actions exist, or a short explicit note if none were captured
 - A transcript-download line at the end of the meeting notes in this exact form: `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)`
@@ -222,6 +226,7 @@ Prefer this structure unless the user explicitly asks for something else:
 - agenda, if already present
 - `## Attendance`
 - `## **Notes**`
+- `* **NOTICE:** Notes generated using AI; please verify accuracy.`
 - a numbered-outline notes body using numbered sections and subsection bullets
 - `1. Opening`
 - `2. Presentation Overview (<speaker>)`
@@ -271,6 +276,7 @@ Before finishing, confirm that:
 - The notes are organized for readability rather than as a raw transcript dump.
 - Major presentation content and follow-up discussion are distinguishable where the meeting structure supports that distinction.
 - The notes body does not repeat the attendee list or meeting date.
+- The notes section includes the exact notice `* **NOTICE:** Notes generated using AI; please verify accuracy.` directly under `## **Notes**`.
 - `Key Takeaways` reflects synthesis from the transcript, not unsupported invention.
 - `Action Items` uses the `Action | Owner | Notes` table format when actions exist.
 - The end of the meeting notes includes an uncommented `* [Download Transcript](https://raw.githubusercontent.com/wiki/openQSE/openqse-admin/YYYY/Meeting-YYYY-MM-DD-transcript.docx)` line with the correct year and date.
