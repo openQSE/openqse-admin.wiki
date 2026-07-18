@@ -28,7 +28,7 @@
 | June 22, 2026 | No meeting - ISC |
 | **June 29, 2026** | **[ORNL - Large-scale quantum chemistry applications with sample-based quantum diagonalization - (Luke Bartel)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-29) [(video)](https://youtu.be/9F5xvfdAwK0) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-20260629.pdf)**  |
 | **July 6, 2026** | **[HPE - Application-Centric Quantum Supercomputing](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-07-06) [(video)](https://youtu.be/Wj9LCnOF23M) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-HPE-20260706.pdf)** |
-| July 13, 2026 | LBL (Anastasiia Butko) |
+| **July 13, 2026** | **[Quantum Hardware Stack (Anastasiia Butko, LBNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-07-13) [(video)](https://youtu.be/OhiFFi9dSZc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-LBNL-20260713.pdf)** |
 | July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
 | July 27, 2026 | Update on Quantum Resource Interface Working group |
 | August 3, 2026 | University of Turin |
