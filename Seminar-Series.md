@@ -34,3 +34,4 @@
 | August 3, 2026 | University of Turin |
 | August 10, 2026 | <TBD> |
 | August 17, 2026 | Infleqtion |
+| August 31, 2026 | Marqov (David Ryan) |
