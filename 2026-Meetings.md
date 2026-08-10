@@ -1,6 +1,7 @@
 # 2026 Meetings
 
  <!-- Sort: newest (top) to oldest (bottom) -->
+ * [[2026/Meeting-2026-08-10|Meeting 2026-08-10]]
  * [[2026/Meeting-2026-08-03|Meeting 2026-08-03]]
  * [[2026/Meeting-2026-07-27|Meeting 2026-07-27]]
  * No Meeting - 2026-07-20 (QCUF/OpenQSE conference)
