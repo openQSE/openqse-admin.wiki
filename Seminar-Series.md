@@ -29,9 +29,9 @@
 | **June 29, 2026** | **[ORNL - Large-scale quantum chemistry applications with sample-based quantum diagonalization - (Luke Bartel)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-06-29) [(video)](https://youtu.be/9F5xvfdAwK0) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-20260629.pdf)**  |
 | **July 6, 2026** | **[HPE - Application-Centric Quantum Supercomputing](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-07-06) [(video)](https://youtu.be/Wj9LCnOF23M) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-HPE-20260706.pdf)** |
 | **July 13, 2026** | **[Quantum Hardware Stack (Anastasiia Butko, LBNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-07-13) [(video)](https://youtu.be/OhiFFi9dSZc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-LBNL-20260713.pdf)** |
-| July 20, 2026 | No Meeting - QCUF/OpenQSE conference |
-| July 27, 2026 | Update on Quantum Resource Interface Working group |
-| August 3, 2026 | University of Turin |
-| August 10, 2026 | <TBD> |
-| August 17, 2026 | Infleqtion |
+| **July 20, 2026** | **OpenQSE Day** [(content)](https://github.com/openQSE/Workshops/tree/main/OpenQSE-2026) |
+| **July 27, 2026** | **[Update on Quantum Resource Interface Working group](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-07-27) [(slides)]() [(video)](https://youtu.be/-1bZYXoNqgo)** |
+| **August 3, 2026** | **[University of Turin](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-03) [(slides)]() [(video)](https://youtu.be/YJPWspaq0ow)**|
+| **August 10, 2026** | **[Working groups coordination strategy meeting](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-10)** |
+| **August 17, 2026** | **[Infleqtion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-17) [(slides)]() [(video)](https://youtu.be/c_yHo0tBmhk)**|
 | August 31, 2026 | Marqov (David Ryan) |
