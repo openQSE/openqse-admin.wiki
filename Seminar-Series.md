@@ -34,4 +34,5 @@
 | **August 3, 2026** | **[University of Turin](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-03) [(slides)]() [(video)](https://youtu.be/YJPWspaq0ow)**|
 | **August 10, 2026** | **[Working groups coordination strategy meeting](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-10)** |
 | **August 17, 2026** | **[Infleqtion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-17) [(slides)]() [(video)](https://youtu.be/c_yHo0tBmhk)**|
+| August 24, 2026 | ORNL , Murali Gopalakrishnan Meena) |
 | August 31, 2026 | Marqov (David Ryan) |
