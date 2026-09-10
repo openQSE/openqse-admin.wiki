@@ -35,4 +35,12 @@
 | **August 10, 2026** | **[Working groups coordination strategy meeting](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-10)** |
 | **August 17, 2026** | **[Infleqtion](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-17) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Infleqtion-20260817.pdf) [(video)](https://youtu.be/c_yHo0tBmhk)**|
 | **August 24, 2026** | **[ORNL , Murali Gopalakrishnan Meena](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-08-24) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-Murali-20260824.pdf) [(video)](https://youtu.be/rBTyI0qv2ZQ)** |
-| August 31, 2026 | Marqov (David Ryan) |
+| August 31, 2026 | Marqov (David Ryan) - Cancelled |
+| **September 7, 2026** | **U.S Holiday - No meeting** |
+| **September 14, 2026** | **QCE Week. No meeting. [QCE openQSE events](https://lnkd.in/p/epzgyHid)**|
+| September 21, 2026 | ORNL |
+| September 28, 2026 | Hybrid Performance Model (NVIDIA/AWS) |
+| October 5, 2026 | |
+| October 12, 2026 | LINKS Foundation |
+| October 19, 2026 | |
+| October 26, 2026 | AMD |
