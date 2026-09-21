@@ -41,6 +41,6 @@
 | September 21, 2026 | SC26 Milestone - Amir Shehata (ORNL) |
 | September 28, 2026 | Hybrid Performance Model - Pooja Rao(NVIDIA), Dimitar Trenev (AWS) |
 | October 5, 2026 | QCUP User experience - Ryan Landfield (ORNL) |
-| October 12, 2026 | LINKS Foundation quantum deployment - Paolo Vivianni |
+| October 12, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
 | October 19, 2026 | Kalyan Gottiparthi (ORNL) |
 | October 26, 2026 | Quantum Control - Graham Schelle (AMD) |
