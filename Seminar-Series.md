@@ -38,7 +38,7 @@
 | August 31, 2026 | Marqov (David Ryan) - Cancelled |
 | **September 7, 2026** | **U.S Holiday - No meeting** |
 | **September 14, 2026** | **QCE Week. No meeting. [QCE openQSE events](https://lnkd.in/p/epzgyHid)**|
-| September 21, 2026 | SC26 Milestone - Amir Shehata (ORNL) |
+| **September 21, 2026** | **[SC26 Milestone - Travis Humble (ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-09-21)** |
 | September 28, 2026 | Hybrid Performance Model - Pooja Rao(NVIDIA), Dimitar Trenev (AWS) |
 | October 5, 2026 | Computational patterns - Ryan Landfield (ORNL) |
 | October 12, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
