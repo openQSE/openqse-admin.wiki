@@ -44,3 +44,7 @@
 | October 12, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
 | October 19, 2026 | Kalyan Gottiparthi (ORNL) |
 | October 26, 2026 | Quantum Control - Graham Schelle (AMD) |
+| November 2, 2026 | Compiler Update (TBD) |
+| November 9, 2026 | QEC Studio (QuEra) |
+| November 16, 2026 | No meeting - SC 26 week |
+| November 23, 2026 | Callum Duncan |
