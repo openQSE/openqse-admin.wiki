@@ -48,3 +48,4 @@
 | November 9, 2026 | QEC Studio (QuEra) |
 | November 16, 2026 | No meeting - SC 26 week |
 | November 23, 2026 | Callum Duncan |
+| December 7, 2026 | Munich Quantum Valley overview (Jorge Echavarria) |
