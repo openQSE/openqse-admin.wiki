@@ -41,9 +41,9 @@
 | **September 21, 2026** | **[SC26 Milestone - Travis Humble (ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-09-21)** |
 | September 28, 2026 | Hybrid Performance Model - Pooja Rao(NVIDIA), Dimitar Trenev (AWS) |
 | October 5, 2026 | Computational patterns - Ryan Landfield (ORNL) |
-| October 12, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
+| October 12, 2026 | Quantum Control - Graham Schelle (AMD) |
 | October 19, 2026 | Kalyan Gottiparthi (ORNL) |
-| October 26, 2026 | Quantum Control - Graham Schelle (AMD) |
+| October 26, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
 | November 2, 2026 | Compiler Update (TBD) |
 | November 9, 2026 | QEC Studio (QuEra) |
 | November 16, 2026 | No meeting - SC 26 week |
