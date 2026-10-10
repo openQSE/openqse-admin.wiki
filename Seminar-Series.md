@@ -49,3 +49,5 @@
 | November 16, 2026 | No meeting - SC 26 week |
 | November 23, 2026 | Callum Duncan |
 | December 7, 2026 | Munich Quantum Valley overview (Jorge Echavarria) |
+| December 14, 2026 | Ibrahim Sabek (USC) |
+| December 21, 2026 | Mar Tejedor (BSC) |
