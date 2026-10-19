@@ -51,3 +51,4 @@
 | December 7, 2026 | Munich Quantum Valley overview (Jorge Echavarria) |
 | December 14, 2026 | Ibrahim Sabek (USC) |
 | December 21, 2026 | Mar Tejedor (BSC) |
+| January 4, 2027 | Mahmoud Elkarargy (Brightskies) |
