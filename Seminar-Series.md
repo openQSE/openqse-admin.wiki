@@ -46,7 +46,7 @@
 | **October 26, 2026** | **[HPC-quantum scheduling and quantum system software - Gabriella Bettonte (E4), Paolo Viviani (LINKS Foundation)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-10-26) [(video)](https://youtu.be/CCsUbTyZ-Tc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-E4-LINKS-20261026.pdf)** |
 | November 2, 2026 | No Meeting |
 | **November 9, 2026** | **[QEC Studio - Rafael Haenel (QuEra)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-11-09) [(video)](https://youtu.be/14-UdmgY8jw) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-QuEra-20261109.pdf)** |
-| November 16, 2026 | No meeting - SC 26 week |
+| **November 16, 2026** | **SC26 openQSE community demonstrations and BoF [(DOE booth demo)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-DOE-SC26-Demo-20261118.pdf) [(MQSC interactive demo)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-MQSC-SC26-Demo-20261118.html) [(BoF slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-SC26-BoF-20261118.pdf)** |
 | **November 23, 2026** | **[Photonic quantum computing architecture and applications - Callum Duncan (Aegiq)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-11-23) [(video)](https://youtu.be/_powaM8BjKc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Aegiq-20261123.pdf)** |
 | November 30, 2026 | Community sync-up and update |
 | December 7, 2026 | Munich Quantum Valley overview (Jorge Echavarria) |
