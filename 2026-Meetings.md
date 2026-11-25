@@ -4,7 +4,6 @@
  * [[2026/Meeting-2026-11-23|Meeting 2026-11-23]]
  * No Meeting - 2026-11-16 (QCE Week)
  * [[2026/Meeting-2026-11-09|Meeting 2026-11-09]]
- * [[2026/Meeting-2026-11-02|Meeting 2026-11-02]]
  * [[2026/Meeting-2026-10-26|Meeting 2026-10-26]]
  * [[2026/Meeting-2026-10-19|Meeting 2026-10-19]]
  * [[2026/Meeting-2026-10-12|Meeting 2026-10-12]]
