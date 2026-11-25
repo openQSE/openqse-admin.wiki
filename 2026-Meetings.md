@@ -2,7 +2,7 @@
 
  <!-- Sort: newest (top) to oldest (bottom) -->
  * [[2026/Meeting-2026-11-23|Meeting 2026-11-23]]
- * No Meeting - 2026-11-16 (QCE Week)
+ * No Meeting - 2026-11-16 (SC26 Week)
  * [[2026/Meeting-2026-11-09|Meeting 2026-11-09]]
  * [[2026/Meeting-2026-10-26|Meeting 2026-10-26]]
  * [[2026/Meeting-2026-10-19|Meeting 2026-10-19]]
