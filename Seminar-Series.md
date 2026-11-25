@@ -39,15 +39,15 @@
 | **September 7, 2026** | **U.S Holiday - No meeting** |
 | **September 14, 2026** | **QCE Week. No meeting. [QCE openQSE events](https://lnkd.in/p/epzgyHid)**|
 | **September 21, 2026** | **[SC26 Milestone - Travis Humble (ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-09-21)** |
-| September 28, 2026 | Hybrid Performance Model - Pooja Rao(NVIDIA), Dimitar Trenev (AWS) |
-| October 5, 2026 | Computational patterns - Ryan Landfield (ORNL) |
-| October 12, 2026 | Quantum Control - Graham Schelle (AMD) |
-| October 19, 2026 | Kalyan Gottiparthi (ORNL) |
-| October 26, 2026 | LINKS Foundation quantum deployment - Paolo Viviani |
+| **September 28, 2026** | **[Hybrid Performance Model - Pooja Rao (NVIDIA), Dimitar Trenev (AWS)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-09-28) [(video)](https://youtu.be/oixJ7QUcLiM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-NVIDIA-AWS-20260928.pdf)** |
+| **October 5, 2026** | **[Computational patterns - Ryan Landfield (ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-10-05) [(video)](https://youtu.be/-AqcLnuMwEM) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-20261005.pdf)** |
+| **October 12, 2026** | **[Quantum Control - Graham Schelle (AMD)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-10-12) [(video)](https://youtu.be/db31CxCdU0I) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-AMD-20261012.pdf)** |
+| **October 19, 2026** | **[HPC-quantum integration for reactive flows - Kalyan Gottiparthi (ORNL)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-10-19) [(video)](https://youtu.be/fKG5rwVMEWk) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-ORNL-20261019.pdf)** |
+| **October 26, 2026** | **[HPC-quantum scheduling and quantum system software - Gabriella Bettonte (E4), Paolo Viviani (LINKS Foundation)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-10-26) [(video)](https://youtu.be/CCsUbTyZ-Tc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-E4-LINKS-20261026.pdf)** |
 | November 2, 2026 | No Meeting |
-| November 9, 2026 | QEC Studio (QuEra) |
+| **November 9, 2026** | **[QEC Studio - Rafael Haenel (QuEra)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-11-09) [(video)](https://youtu.be/14-UdmgY8jw) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-QuEra-20261109.pdf)** |
 | November 16, 2026 | No meeting - SC 26 week |
-| November 23, 2026 | Callum Duncan |
+| **November 23, 2026** | **[Photonic quantum computing architecture and applications - Callum Duncan (Aegiq)](https://github.com/openQSE/openqse-admin/wiki/Meeting-2026-11-23) [(video)](https://youtu.be/_powaM8BjKc) [(slides)](https://github.com/openQSE/Workshops/blob/main/OpenQSE-WG/openQSE-Aegiq-20261123.pdf)** |
 | December 7, 2026 | Munich Quantum Valley overview (Jorge Echavarria) |
 | December 14, 2026 | Ibrahim Sabek (USC) |
 | December 21, 2026 | Mar Tejedor (BSC) |
