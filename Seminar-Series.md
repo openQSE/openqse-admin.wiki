@@ -54,3 +54,4 @@
 | December 21, 2026 | Mar Tejedor (BSC) |
 | January 4, 2027 | Mahmoud Elkarargy (Brightskies) |
 | January 18, 2027 | Samuel Richard, Suzanne Talon (CalculQuebec) |
+| February 1, 2027 | Riverlane |
