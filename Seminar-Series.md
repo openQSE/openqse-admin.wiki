@@ -58,3 +58,4 @@
 | January 25, 2027 | Mariam Kiran - Quantum Networking (ORNL) |
 | February 1, 2027 | Riverlane |
 | February 8, 2027 | Qoro |
+| February 15, 2027 | Quandella |
